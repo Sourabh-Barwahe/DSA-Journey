@@ -20,5 +20,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Sourabh-Barwahe/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/Sourabh-Barwahe/DSA-Journey/tree/master/0205-isomorphic-strings) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Sourabh-Barwahe/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Sourabh-Barwahe/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Sourabh-Barwahe/DSA-Journey/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
